@@ -1,0 +1,9 @@
+[package]
+name = "krewire-security"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Directory traversal guards and SSRF host validation for Krewire Rust"
+
+[dependencies]
+krewire-errors = { path = "../../core/errors" }
