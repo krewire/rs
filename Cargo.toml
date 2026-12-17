@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+    "core/errors",
+    "core/env",
+    "security/http",
+]
