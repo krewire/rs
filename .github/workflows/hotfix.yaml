@@ -1,0 +1,21 @@
+name: Hotfix
+
+on:
+  push:
+    branches:
+      - 'hotfix/**'
+  pull_request:
+    branches:
+      - 'hotfix/**'
+  workflow_dispatch:
+
+jobs:
+  hotfix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: Format, lint & test
+        run: cargo fmt --check && cargo clippy --workspace --all-targets && cargo test --workspace
