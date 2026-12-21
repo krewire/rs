@@ -1,15 +1,31 @@
-# Krewire Rust (`krewire/rs`)
+# Krewire Rust Libraries (`rs/`)
 
-> **Modular, zero-dependency Rust crates for the Krewire polyglot SDLC ecosystem.**
+> Layer 5 **Krewire Libraries** — zero-dependency Rust workspace crates structured as `rs/<module>/<submodule>/`, MIT licensed.
 
-## Crates
-- `krewire-errors` (`core/errors`): `KrewireError` and `ErrorCode`
-- `krewire-env` (`core/env`): `${env:NAME}` secret reference resolver
-- `krewire-security` (`security/http`): `safe_path` traversal guard and `is_private_host` SSRF guard
+## Workspace Crates
 
-## Quality Gates
+| Crate | Path | Description |
+|---|---|---|
+| `core/errors` | `core/errors/` | Structured error types |
+| `core/env` | `core/env/` | Environment parsing and `${env:NAME}` resolution |
+| `security/http` | `security/http/` | HTTP security and URL/path guards |
+
+## Registry
+
+```toml
+# .cargo/config.toml
+[registries.krewire]
+index = "sparse+https://pkg.krewire.com/rs/index/"
+```
+
+## Build & Test
+
 ```bash
-cargo fmt --check
-cargo clippy --workspace --all-targets
 cargo test --workspace
 ```
+
+## Documentation
+
+- [docs/index.md](docs/index.md) — Documentation hub
+- [docs/getting-started.md](docs/getting-started.md) — Quick start
+- [docs/modules.md](docs/modules.md) — Crate reference
