@@ -5,6 +5,7 @@ members = [
     "core/env",
     "core/config",
     "core/log",
+    "mcp",
     "security/http",
     "security/validation",
 ]

@@ -1,0 +1,9 @@
+[package]
+name = "krewire-mcp"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency JSON-RPC 2.0 MCP message builders for Krewire Rust"
+
+[dependencies]
+krewire-errors = { path = "../core/errors" }

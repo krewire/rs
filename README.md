@@ -12,6 +12,7 @@
 | `core/log` | `core/log/` | Leveled structured JSON logger |
 | `security/http` | `security/http/` | HTTP security and URL/path guards |
 | `security/validation` | `security/validation/` | Field and range validation utilities |
+| `mcp` | `mcp/` | JSON-RPC 2.0 MCP message builders |
 
 ## Registry
 
