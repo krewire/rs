@@ -1,0 +1,10 @@
+[package]
+name = "krewire-config"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Recursive ${env:NAME} configuration secret expansion for Krewire Rust"
+
+[dependencies]
+krewire-env = { path = "../env" }
+krewire-errors = { path = "../errors" }

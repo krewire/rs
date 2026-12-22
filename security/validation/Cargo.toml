@@ -1,0 +1,9 @@
+[package]
+name = "krewire-validation"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency schema and field validation for Krewire Rust"
+
+[dependencies]
+krewire-errors = { path = "../../core/errors" }

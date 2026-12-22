@@ -8,7 +8,10 @@
 |---|---|---|
 | `core/errors` | `core/errors/` | Structured error types |
 | `core/env` | `core/env/` | Environment parsing and `${env:NAME}` resolution |
+| `core/config` | `core/config/` | Recursive `${env:NAME}` configuration secret expansion |
+| `core/log` | `core/log/` | Leveled structured JSON logger |
 | `security/http` | `security/http/` | HTTP security and URL/path guards |
+| `security/validation` | `security/validation/` | Field and range validation utilities |
 
 ## Registry
 
