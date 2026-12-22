@@ -1,0 +1,17 @@
+# Krewire Rust Libraries (llms.txt)
+
+> Layer 5 Krewire Libraries: 7 zero-dependency Rust workspace crates (`rs/<module>/<submodule>/`, stdlib only, MIT).
+
+## Crates
+- `core/errors` (`krewire-errors`): structured `ErrorCode` and `KrewireError`
+- `core/env` (`krewire-env`): `${env:NAME}` secret reference resolver
+- `core/config` (`krewire-config`): recursive `ConfigValue` secret expansion
+- `core/log` (`krewire-log`): leveled structured JSON `Logger`
+- `security/http` (`krewire-security-http`): HTTP security and URL/path guards
+- `security/validation` (`krewire-validation`): field and range validators
+- `mcp` (`krewire-mcp`): JSON-RPC 2.0 MCP message builders
+
+## Commands
+- `cargo fmt --check`
+- `cargo clippy --workspace --all-targets`
+- `cargo test --workspace`
