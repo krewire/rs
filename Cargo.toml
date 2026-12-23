@@ -9,4 +9,5 @@ members = [
     "mcp",
     "security/http",
     "security/validation",
+    "web",
 ]

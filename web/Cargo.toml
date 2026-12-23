@@ -1,0 +1,9 @@
+[package]
+name = "krewire-web"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Framework-agnostic HTTP adapter bridging Rust (Axum/Actix/Tower) services to Krewire"
+
+[dependencies]
+krewire-bridge = { path = "../core/bridge" }
