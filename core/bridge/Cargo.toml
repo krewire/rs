@@ -1,0 +1,8 @@
+[package]
+name = "krewire-bridge"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Cross-language Krewire polyglot bridge contract for Rust services"
+
+[dependencies]
