@@ -1,0 +1,6 @@
+[package]
+name = "krewire-config-loader"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Typed configuration loader with defaults and env overrides"

@@ -1,13 +1,27 @@
 [workspace]
 resolver = "2"
 members = [
+    "ai",
+    "app",
+    "async",
+    "cache",
+    "config",
     "core/bridge",
     "core/errors",
     "core/env",
     "core/config",
     "core/log",
+    "data",
+    "infra",
     "mcp",
+    "messaging",
+    "observability",
+    "runtime",
     "security/http",
     "security/validation",
+    "testing",
+    "tui",
+    "ui",
+    "util",
     "web",
 ]

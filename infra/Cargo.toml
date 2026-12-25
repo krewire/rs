@@ -1,0 +1,6 @@
+[package]
+name = "krewire-infra"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Declarative deployment plan and state drift diff"

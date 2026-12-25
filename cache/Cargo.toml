@@ -1,0 +1,6 @@
+[package]
+name = "krewire-cache"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "In-memory TTL cache store"

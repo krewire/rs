@@ -1,0 +1,6 @@
+[package]
+name = "krewire-util"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency Krewire utilities: slug, pagination, and money helpers"
