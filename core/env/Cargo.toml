@@ -1,6 +1,6 @@
 [package]
 name = "krewire-env"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "MIT"
 description = "Typed environment reader and ${env:NAME} secret resolver for Krewire Rust"
